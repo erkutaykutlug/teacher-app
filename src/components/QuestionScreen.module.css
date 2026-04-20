@@ -1,0 +1,141 @@
+.container {
+  text-align: center;
+}
+
+.progress {
+  font-size: 0.95rem;
+  color: #888;
+  margin-bottom: 8px;
+}
+
+.prompt {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 24px;
+}
+
+.visualAid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  background: #f8f9ff;
+  border: 2px solid #dce8ff;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.visualGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: center;
+  max-width: 200px;
+}
+
+.visualEmoji {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.visualOperator {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.visualEmpty {
+  font-size: 0.9rem;
+  color: #999;
+  font-style: italic;
+}
+
+.choiceList {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.choiceButton {
+  width: 100%;
+  border-radius: 10px;
+  padding: 14px 20px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.choiceIcon {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.choiceDefault {
+  background: #f0f4ff;
+  border: 2px solid #aac4ff;
+  color: #2c3e50;
+}
+
+.choiceCorrect {
+  background: #d4edda;
+  border: 2px solid #28a745;
+  color: #155724;
+}
+
+.choiceWrong {
+  background: #f8d7da;
+  border: 2px solid #dc3545;
+  color: #721c24;
+}
+
+.feedbackBox {
+  background: #fff3cd;
+  border: 2px solid #ffc107;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+}
+
+.feedbackEmoji {
+  font-size: 2.5rem;
+  margin-bottom: 4px;
+}
+
+.feedbackLabel {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #856404;
+  margin: 0 0 6px 0;
+}
+
+.feedbackText {
+  font-size: 1rem;
+  color: #555;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.nextButton {
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 32px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.nextButton:hover {
+  background: #0056b3;
+}

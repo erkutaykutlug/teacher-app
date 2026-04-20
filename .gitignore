@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+
+# Environment
+.env
+
+# GPT-2 weights (~500 MB)
+model/gpt2/
+
+# Generated curriculum data
+model/data/*.jsonl
+model/data/curriculum.json
+model/data/wiki_data.json
+
+# Trained model checkpoints
+model/checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store

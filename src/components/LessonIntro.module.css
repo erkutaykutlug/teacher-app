@@ -1,0 +1,59 @@
+.container {
+  text-align: center;
+}
+
+.title {
+  font-size: 1.6rem;
+  color: #2c3e50;
+  margin-bottom: 12px;
+}
+
+.conceptText {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+.examples {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.exampleCard {
+  background: #fff9e6;
+  border: 2px solid #ffd966;
+  border-radius: 10px;
+  padding: 12px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.expression {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.visualHint {
+  font-size: 1rem;
+  color: #666;
+}
+
+.startButton {
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 32px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.startButton:hover {
+  background: #218838;
+}
